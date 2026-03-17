@@ -4,7 +4,7 @@ using System.Text;
 
 namespace WinFormsApp3
 {
-    internal class Length
+    public class Length
     {
     }
 }
